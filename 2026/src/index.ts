@@ -63,5 +63,5 @@ console.log("ADVENT OF CODE 2026");
 if (!provided_solution || typeof provided_solution !== "number") {
   askForSolution();
 } else {
-  // runSolution(provided_solution);
+  runSolution(provided_solution);
 }

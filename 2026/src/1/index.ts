@@ -49,18 +49,21 @@ Analyze your list of IDs. What do you get if you multiply together the three IDs
  * 
  */
 
-// import { splitFileOnNewLine } from "../utils.ts";
-// import { countNumInSequence } from "./safecracker.ts";
+import {
+  splitFileOnNewLine,
+} from "../utils.ts";
+import {
+  getSumOfCommonParts,
+} from "./core.ts";
 
 export const run = () => {
-  // const data: string[] = splitFileOnNewLine(import.meta.dirname + "/input.txt");
+  const data: number[] = splitFileOnNewLine(import.meta.dirname + "/input.txt");
 
-  // const pw1 = countNumInSequence(data);
+  const p1 = getSumOfCommonParts(3,data);
   // const pw2 = countNumInSequence(data, true);
 
   // const prev_pw2_attempts = [7380, 6294];
 
-  console.log("Part 1");
   // if (prev_pw2_attempts.indexOf(pw2) !== -1) {
   //   console.log("Part 2, IS WRONG YOU SOD:", pw2);
   // } else {
