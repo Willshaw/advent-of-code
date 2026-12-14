@@ -5,7 +5,7 @@ import * as path from "path";
 const solutions: (() => void)[] = [];
 const provided_solution = parseInt(process.argv[2]);
 
-const SOLUTIONS_DIR = path.join(process.cwd(), ".");
+const SOLUTIONS_DIR = path.join(process.cwd(), ".") + "/src";
 const entries = await fs.readdir(SOLUTIONS_DIR, { withFileTypes: true });
 
 const solutionDirs = entries
