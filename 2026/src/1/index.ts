@@ -57,10 +57,12 @@ import {
 } from "./core.ts";
 
 export const run = () => {
-  const data: number[] = splitFileOnNewLine(import.meta.dirname + "/input.txt");
+  const data: string[] = splitFileOnNewLine(import.meta.dirname + "/input.txt");
 
   const p1 = getSumOfCommonParts(3,data);
   // const pw2 = countNumInSequence(data, true);
+
+  console.log("part 1", p1);
 
   // const prev_pw2_attempts = [7380, 6294];
 

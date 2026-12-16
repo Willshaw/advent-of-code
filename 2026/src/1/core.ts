@@ -1,4 +1,4 @@
-import { PartsCount } from "./interfaces.ts";
+import type { PartsCount } from "./interfaces.ts";
 // import { getMostCommonAverages } from "../utils";
 
 const getSumOfCommonParts = (count: number, parts: string[]) => {
