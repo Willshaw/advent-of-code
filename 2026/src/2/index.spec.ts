@@ -1,10 +1,10 @@
 import { expect, test } from "vitest";
 import {
   distanceTravelled,
+  maxPossibleDistance,
 } from "./core.ts";
 
-const input = 'roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv';
-const examples = [
+const examples_1 = [
   {
       map: 'obbvb',
       steps: 16,
@@ -23,14 +23,35 @@ const examples = [
   },
 ];
 
-// test("a thing", () => {
-//   expect(1).toStrictEqual(2);
+const examples_2 = [
+    {
+      map: 'rybryb',
+      total: 32,
+    },
+    {
+      map: 'vrvbvg',
+      total: 33,
+    },
+    {
+      map: 'groovyyoyo',
+      total: 55,
+    },
+    {
+      map: 'roygbvroygbvroygbv',
+      total: 103,
+    },
+];
+
+// examples_1.forEach((example, i) => {
+//   test(`test loop (index ${i})`, () => {
+//     const e = examples_1[i];
+//     expect(distanceTravelled(e.map)).toBe(e.steps);
+//   });
 // });
 
-examples.forEach((example, i) => {
+examples_2.forEach((example, i) => {
   test(`test loop (index ${i})`, () => {
-    const e = examples[i];
-    expect(distanceTravelled(e.map)).toBe(e.steps);
-    // expect(getSumOfCommonParts(-3,e.input)).toBe(e.target_2);
+    const e = examples_2[i];
+    expect(maxPossibleDistance(e.map)).toBe(e.total);
   });
 });

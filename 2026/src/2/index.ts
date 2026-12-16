@@ -72,6 +72,8 @@ import {
 } from "../utils.ts";
 import {
   distanceTravelled,
+  maxPossibleDistance,
+  // maxPossibleDistance,
 } from "./core.ts";
 
 export const run = () => {
@@ -79,6 +81,7 @@ export const run = () => {
 
   const answers = [
     distanceTravelled(data),
+    maxPossibleDistance(data),
   ].forEach((answer, i) => {
     console.log(`part {i}`, answer);
   });
