@@ -46,6 +46,19 @@ Maybe there's a faster way to find what they're looking for: identify the three 
 In this list, the three most common IDs are 76, 57, and 43. Surely, these are the IDs for the gizmos, contraptions, and apparatuses! (Multiplying these IDs together gives 186276.)
 
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
+
+Your puzzle answer was 208811148.
+
+The first half of this puzzle is complete! It provides one gold star: *
+
+--- Part Two ---
+That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
+
+While they're loaded onto the train, you go to help the Elves looking for the remaining three types of things they need: thingamabobs, thingamajigs, and screws. One of the Elves vaguely recalls her grandfather complaining about how he had to walk all the way across the shed every time he needed a thingamajig, thingamabob, or a screw, since there were always so few containers of each.
+
+This time, you'll need to identify the three least common IDs in the list. In the example list above, the three least common IDs are 45, 78, and 55; these multiply together to produce 193050.
+
+Analyze your list of IDs again. What do you get if you multiply together the three IDs which appear least often?
  * 
  */
 
@@ -59,16 +72,11 @@ import {
 export const run = () => {
   const data: string[] = splitFileOnNewLine(import.meta.dirname + "/input.txt");
 
-  const p1 = getSumOfCommonParts(3,data);
-  // const pw2 = countNumInSequence(data, true);
+  const answers = [
+    getSumOfCommonParts(3,data),
+    getSumOfCommonParts(-3,data),
+  ].forEach((answer, i) => {
+    console.log(`part {i}`, answer);
+  })
 
-  console.log("part 1", p1);
-
-  // const prev_pw2_attempts = [7380, 6294];
-
-  // if (prev_pw2_attempts.indexOf(pw2) !== -1) {
-  //   console.log("Part 2, IS WRONG YOU SOD:", pw2);
-  // } else {
-  //   console.log("Part 2, password:", pw2);
-  // }
 };

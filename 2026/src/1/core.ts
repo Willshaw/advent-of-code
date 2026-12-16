@@ -1,5 +1,4 @@
 import type { PartsCount } from "./interfaces.ts";
-// import { getMostCommonAverages } from "../utils";
 
 const getSumOfCommonParts = (count: number, parts: string[]) => {
 
@@ -22,9 +21,12 @@ const getSumOfCommonParts = (count: number, parts: string[]) => {
     }
   }).sort((a, b) => b.count - a.count);
 
-  const top_x = parts_list.slice(0, count);
-
-  console.log(top_x);
+  let top_x = [];
+  if(count < 0) {
+    top_x = parts_list.slice(count);
+  } else {
+    top_x = parts_list.slice(0, count);
+  }
 
   return top_x.reduce((total, part) => {
     return total * parseInt(part.id);
